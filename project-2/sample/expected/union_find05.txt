@@ -1,0 +1,249 @@
+Initialized with 36 elements.
+Root of 24 is 24
+Mean of region containing 28 is 1
+Root of 8 is 8
+Unioned 18 and 20
+Unioned 22 and 2
+Mean of region containing 4 is 1
+Unioned 11 and 22
+Root of 17 is 17
+Root of 14 is 14
+Unioned 31 and 30
+Root of 16 is 16
+Root of 8 is 8
+Root of 3 is 3
+Unioned 5 and 6
+Root of 8 is 8
+Root of 2 is 2
+Mean of region containing 12 is 1
+Unioned 34 and 23
+Root of 34 is 23
+Root of 0 is 0
+Mean of region containing 34 is 1
+Unioned 3 and 13
+Unioned 28 and 12
+Root of 25 is 25
+Root of 33 is 33
+Root of 29 is 29
+Root of 16 is 16
+Unioned 33 and 3
+Mean of region containing 30 is 1
+Unioned 6 and 13
+Root of 35 is 35
+Root of 30 is 30
+Mean of region containing 8 is 1
+Mean of region containing 21 is 1
+Root of 18 is 18
+Root of 2 is 2
+Root of 16 is 16
+Mean of region containing 25 is 1
+Root of 31 is 30
+Mean of region containing 4 is 1
+Root of 32 is 32
+Root of 19 is 19
+Root of 32 is 32
+Unioned 30 and 19
+Root of 11 is 2
+Root of 27 is 27
+Root of 34 is 23
+Mean of region containing 30 is 1
+Mean of region containing 8 is 1
+Root of 22 is 2
+Unioned 6 and 10
+Root of 10 is 3
+Mean of region containing 2 is 1
+Root of 25 is 25
+Mean of region containing 24 is 1
+Root of 9 is 9
+Unioned 24 and 16
+Unioned 7 and 9
+Unioned 21 and 14
+Root of 1 is 1
+Root of 21 is 14
+Root of 13 is 3
+Root of 5 is 3
+Mean of region containing 3 is 1
+Unioned 27 and 17
+Mean of region containing 26 is 1
+Unioned 8 and 14
+Root of 16 is 16
+Root of 1 is 1
+Unioned 35 and 10
+Root of 28 is 12
+Root of 19 is 30
+Mean of region containing 30 is 1
+Mean of region containing 14 is 1
+Unioned 30 and 22
+Root of 18 is 18
+Root of 14 is 14
+Mean of region containing 0 is 1
+Unioned 10 and 4
+Root of 22 is 2
+Mean of region containing 20 is 1
+Root of 0 is 0
+Root of 15 is 15
+Mean of region containing 33 is 1
+Root of 27 is 17
+Unioned 20 and 22
+Mean of region containing 28 is 1
+Mean of region containing 21 is 1
+Mean of region containing 28 is 1
+Root of 12 is 12
+Mean of region containing 19 is 1
+Unioned 25 and 14
+Unioned 6 and 1
+Mean of region containing 30 is 1
+Unioned 29 and 32
+Unioned 11 and 7
+Root of 6 is 3
+Unioned 10 and 25
+Error: Attempted to union a region with itself (region 2)
+Unioned 15 and 13
+Mean of region containing 14 is 1
+Root of 27 is 17
+Root of 34 is 23
+Root of 27 is 17
+Root of 2 is 2
+Mean of region containing 6 is 1
+Mean of region containing 26 is 1
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 2)
+Unioned 29 and 14
+Mean of region containing 11 is 1
+Mean of region containing 18 is 1
+Unioned 22 and 29
+Root of 25 is 3
+Root of 35 is 3
+Root of 19 is 3
+Unioned 12 and 23
+Mean of region containing 12 is 1
+Unioned 11 and 28
+Mean of region containing 15 is 1
+Mean of region containing 16 is 1
+Root of 23 is 3
+Mean of region containing 22 is 1
+Root of 35 is 3
+Root of 30 is 3
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 18 is 1
+Mean of region containing 24 is 1
+Root of 6 is 3
+Mean of region containing 6 is 1
+Mean of region containing 35 is 1
+Mean of region containing 29 is 1
+Root of 28 is 3
+Mean of region containing 4 is 1
+Root of 13 is 3
+Mean of region containing 12 is 1
+Unioned 17 and 18
+Root of 35 is 3
+Mean of region containing 7 is 1
+Root of 22 is 3
+Mean of region containing 17 is 1
+Root of 14 is 3
+Mean of region containing 1 is 1
+Mean of region containing 32 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 31 is 3
+Mean of region containing 2 is 1
+Mean of region containing 3 is 1
+Unioned 16 and 1
+Mean of region containing 22 is 1
+Mean of region containing 5 is 1
+Root of 1 is 3
+Mean of region containing 31 is 1
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Root of 31 is 3
+Mean of region containing 25 is 1
+Root of 33 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 28 is 3
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 5 is 1
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 34 is 1
+Mean of region containing 18 is 1
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 8 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 18 is 3
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 14 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 21 is 3
+Root of 6 is 3
+Mean of region containing 0 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 6 is 3
+Root of 35 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 18 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 18 is 3
+Root of 3 is 3
+Mean of region containing 7 is 1
+Root of 28 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 22 is 3
+Mean of region containing 4 is 1
+Root of 21 is 3
+Mean of region containing 11 is 1
+Mean of region containing 31 is 1
+Mean of region containing 13 is 1
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 32 is 1
+Mean of region containing 25 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 30 is 3
+Mean of region containing 17 is 1
+Unioned 26 and 14
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 19 is 1
+Root of 32 is 3
+Root of 22 is 3
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 0 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 19 is 3
+Mean of region containing 15 is 1
+Root of 12 is 3
+Root of 20 is 3
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 17 is 1
+Root of 14 is 3
+Error: Attempted to union a region with itself (region 3)
+Mean of region containing 34 is 1
+Mean of region containing 35 is 1
+Root of 15 is 3
+Root of 4 is 3
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Root of 35 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 20 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 19 is 3
+Root of 28 is 3
+Root of 9 is 3
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Error: Attempted to union a region with itself (region 3)
+Root of 23 is 3
+Error: Attempted to union a region with itself (region 3)
+Root of 34 is 3
+Root of 11 is 3
+Root of 7 is 3
+Mean of region containing 15 is 1
+Error: Attempted to union a region with itself (region 3)
+Root of 11 is 3
+Error: Attempted to union a region with itself (region 3)
+Region count: 2

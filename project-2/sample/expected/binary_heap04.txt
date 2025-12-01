@@ -1,0 +1,22 @@
+
+
+
+81.72
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+
+
+
+-90.73
+-52.64
+-38.11
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!

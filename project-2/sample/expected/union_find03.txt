@@ -1,0 +1,32 @@
+Initialized with 8 elements.
+Unioned 1 and 5
+Unioned 3 and 6
+Root of 6 is 3
+Mean of region containing 3 is 1.0
+Mean of region containing 1 is 1.0
+Mean of region containing 2 is 1.0
+Mean of region containing 4 is 1.0
+Unioned 2 and 0
+Unioned 2 and 4
+Root of 2 is 0
+Root of 6 is 3
+Error: Attempted to union a region with itself (region 0)
+Root of 6 is 3
+Mean of region containing 0 is 1.0
+Root of 1 is 1
+Mean of region containing 6 is 1.0
+Root of 6 is 3
+Mean of region containing 5 is 1.0
+Root of 0 is 0
+Unioned 2 and 1
+Unioned 7 and 0
+Mean of region containing 5 is 1.0
+Mean of region containing 0 is 1.0
+Mean of region containing 2 is 1.0
+Mean of region containing 5 is 1.0
+Error: Attempted to union a region with itself (region 0)
+Mean of region containing 0 is 1.0
+Root of 7 is 0
+Mean of region containing 0 is 1.0
+Mean of region containing 7 is 1.0
+Region count: 2

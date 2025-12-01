@@ -1,0 +1,10 @@
+int
+remove
+peek
+add 0
+size
+remove
+size
+remove
+peek
+quit

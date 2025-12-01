@@ -1,0 +1,29 @@
+Initialized with 18 elements.
+Mean of region containing 6 is 1
+Unioned 12 and 15
+Unioned 14 and 11
+Unioned 15 and 8
+Error: Attempted to union a region with itself (region 12)
+Root of 11 is 11
+Mean of region containing 14 is 1
+Error: Attempted to union a region with itself (region 12)
+Unioned 13 and 9
+Root of 0 is 0
+Mean of region containing 17 is 1
+Unioned 17 and 13
+Root of 13 is 9
+Root of 7 is 7
+Root of 9 is 9
+Root of 8 is 12
+Root of 1 is 1
+Root of 0 is 0
+Unioned 1 and 7
+Mean of region containing 13 is 1
+Mean of region containing 0 is 1
+Root of 14 is 11
+Root of 5 is 5
+Unioned 13 and 5
+Mean of region containing 3 is 1
+Unioned 11 and 7
+Mean of region containing 0 is 1
+Region count: 10

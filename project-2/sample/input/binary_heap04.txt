@@ -1,0 +1,23 @@
+float
+min heap
+insert 81.72
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert -38.11
+insert -90.73
+insert -52.64
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+quit

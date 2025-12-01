@@ -1,0 +1,1849 @@
+Initialized with 455 elements.
+Mean of region containing 386 is 1
+Mean of region containing 10 is 1
+Mean of region containing 232 is 1
+Root of 205 is 205
+Root of 386 is 386
+Root of 178 is 178
+Mean of region containing 363 is 1
+Unioned 34 and 320
+Root of 378 is 378
+Unioned 365 and 104
+Unioned 133 and 117
+Unioned 377 and 212
+Unioned 405 and 356
+Mean of region containing 220 is 1
+Unioned 136 and 125
+Mean of region containing 203 is 1
+Mean of region containing 371 is 1
+Mean of region containing 95 is 1
+Unioned 33 and 297
+Unioned 132 and 337
+Mean of region containing 149 is 1
+Unioned 150 and 175
+Mean of region containing 4 is 1
+Mean of region containing 168 is 1
+Mean of region containing 207 is 1
+Unioned 427 and 415
+Unioned 340 and 290
+Unioned 369 and 215
+Unioned 63 and 334
+Unioned 447 and 208
+Root of 227 is 227
+Mean of region containing 224 is 1
+Unioned 354 and 59
+Root of 117 is 117
+Mean of region containing 229 is 1
+Unioned 24 and 338
+Unioned 22 and 379
+Root of 168 is 168
+Root of 66 is 66
+Root of 404 is 404
+Unioned 378 and 384
+Mean of region containing 332 is 1
+Root of 409 is 409
+Unioned 86 and 173
+Root of 128 is 128
+Unioned 375 and 236
+Root of 451 is 451
+Unioned 360 and 106
+Mean of region containing 82 is 1
+Mean of region containing 206 is 1
+Mean of region containing 144 is 1
+Mean of region containing 58 is 1
+Unioned 5 and 232
+Mean of region containing 105 is 1
+Unioned 161 and 315
+Mean of region containing 243 is 1
+Root of 355 is 355
+Unioned 165 and 191
+Unioned 83 and 230
+Mean of region containing 137 is 1
+Unioned 14 and 188
+Mean of region containing 76 is 1
+Mean of region containing 56 is 1
+Unioned 387 and 433
+Root of 53 is 53
+Mean of region containing 30 is 1
+Unioned 378 and 139
+Mean of region containing 400 is 1
+Unioned 144 and 317
+Unioned 388 and 350
+Unioned 262 and 305
+Root of 351 is 351
+Mean of region containing 214 is 1
+Root of 76 is 76
+Root of 174 is 174
+Root of 320 is 34
+Mean of region containing 104 is 1
+Unioned 375 and 42
+Mean of region containing 424 is 1
+Mean of region containing 93 is 1
+Root of 37 is 37
+Root of 133 is 117
+Unioned 318 and 390
+Mean of region containing 278 is 1
+Root of 411 is 411
+Unioned 451 and 94
+Mean of region containing 307 is 1
+Unioned 106 and 83
+Mean of region containing 408 is 1
+Mean of region containing 126 is 1
+Root of 303 is 303
+Unioned 333 and 228
+Unioned 300 and 50
+Unioned 170 and 252
+Root of 169 is 169
+Unioned 156 and 220
+Root of 243 is 243
+Root of 234 is 234
+Root of 225 is 225
+Mean of region containing 266 is 1
+Unioned 426 and 207
+Unioned 187 and 188
+Root of 333 is 228
+Unioned 84 and 250
+Root of 447 is 208
+Root of 124 is 124
+Root of 176 is 176
+Mean of region containing 271 is 1
+Mean of region containing 441 is 1
+Root of 81 is 81
+Mean of region containing 428 is 1
+Unioned 197 and 256
+Unioned 166 and 80
+Mean of region containing 279 is 1
+Mean of region containing 328 is 1
+Mean of region containing 225 is 1
+Unioned 209 and 118
+Unioned 412 and 19
+Mean of region containing 216 is 1
+Unioned 148 and 410
+Unioned 249 and 23
+Unioned 409 and 410
+Mean of region containing 223 is 1
+Mean of region containing 46 is 1
+Mean of region containing 234 is 1
+Root of 436 is 436
+Mean of region containing 313 is 1
+Unioned 134 and 54
+Unioned 189 and 87
+Mean of region containing 165 is 1
+Mean of region containing 347 is 1
+Unioned 450 and 112
+Mean of region containing 24 is 1
+Root of 16 is 16
+Root of 253 is 253
+Root of 190 is 190
+Unioned 160 and 369
+Unioned 173 and 304
+Unioned 86 and 352
+Root of 451 is 94
+Unioned 318 and 101
+Root of 292 is 292
+Root of 73 is 73
+Root of 251 is 251
+Mean of region containing 300 is 1
+Mean of region containing 320 is 1
+Root of 342 is 342
+Mean of region containing 0 is 1
+Unioned 277 and 168
+Unioned 51 and 160
+Unioned 58 and 273
+Root of 280 is 280
+Unioned 275 and 109
+Root of 260 is 260
+Unioned 379 and 206
+Mean of region containing 193 is 1
+Mean of region containing 161 is 1
+Unioned 398 and 163
+Root of 16 is 16
+Root of 148 is 148
+Mean of region containing 385 is 1
+Mean of region containing 255 is 1
+Root of 369 is 215
+Unioned 136 and 8
+Unioned 46 and 308
+Unioned 435 and 250
+Root of 346 is 346
+Unioned 249 and 52
+Mean of region containing 339 is 1
+Root of 244 is 244
+Root of 67 is 67
+Root of 274 is 274
+Mean of region containing 169 is 1
+Mean of region containing 10 is 1
+Mean of region containing 177 is 1
+Mean of region containing 373 is 1
+Root of 217 is 217
+Mean of region containing 234 is 1
+Root of 264 is 264
+Unioned 442 and 4
+Unioned 434 and 295
+Mean of region containing 453 is 1
+Mean of region containing 85 is 1
+Root of 315 is 161
+Root of 156 is 156
+Mean of region containing 63 is 1
+Unioned 230 and 223
+Root of 230 is 83
+Unioned 315 and 174
+Unioned 107 and 347
+Unioned 106 and 68
+Mean of region containing 431 is 1
+Unioned 94 and 263
+Unioned 6 and 154
+Unioned 335 and 2
+Root of 387 is 387
+Mean of region containing 390 is 1
+Unioned 251 and 67
+Root of 41 is 41
+Mean of region containing 392 is 1
+Mean of region containing 4 is 1
+Root of 287 is 287
+Root of 229 is 229
+Unioned 406 and 411
+Unioned 46 and 74
+Mean of region containing 137 is 1
+Mean of region containing 107 is 1
+Unioned 121 and 199
+Mean of region containing 134 is 1
+Mean of region containing 19 is 1
+Root of 51 is 215
+Root of 426 is 207
+Unioned 286 and 164
+Unioned 147 and 378
+Unioned 363 and 292
+Mean of region containing 381 is 1
+Mean of region containing 435 is 1
+Root of 334 is 63
+Unioned 164 and 192
+Mean of region containing 129 is 1
+Root of 311 is 311
+Unioned 380 and 264
+Unioned 259 and 158
+Root of 433 is 387
+Unioned 322 and 338
+Mean of region containing 146 is 1
+Mean of region containing 282 is 1
+Root of 320 is 34
+Root of 253 is 253
+Root of 326 is 326
+Unioned 99 and 141
+Mean of region containing 59 is 1
+Mean of region containing 88 is 1
+Unioned 220 and 72
+Root of 6 is 6
+Unioned 318 and 264
+Unioned 398 and 83
+Mean of region containing 428 is 1
+Mean of region containing 38 is 1
+Root of 203 is 203
+Mean of region containing 331 is 1
+Root of 413 is 413
+Unioned 28 and 320
+Root of 21 is 21
+Mean of region containing 161 is 1
+Root of 191 is 165
+Mean of region containing 130 is 1
+Mean of region containing 412 is 1
+Unioned 376 and 278
+Unioned 229 and 100
+Root of 220 is 156
+Root of 325 is 325
+Mean of region containing 108 is 1
+Unioned 262 and 320
+Unioned 49 and 77
+Unioned 75 and 69
+Unioned 355 and 375
+Root of 141 is 99
+Root of 138 is 138
+Root of 54 is 54
+Mean of region containing 272 is 1
+Root of 171 is 171
+Unioned 369 and 350
+Mean of region containing 118 is 1
+Root of 71 is 71
+Root of 171 is 171
+Mean of region containing 133 is 1
+Root of 37 is 37
+Root of 139 is 378
+Unioned 452 and 321
+Root of 223 is 83
+Unioned 290 and 296
+Unioned 368 and 116
+Unioned 92 and 116
+Unioned 195 and 38
+Mean of region containing 446 is 1
+Root of 204 is 204
+Mean of region containing 338 is 1
+Root of 223 is 83
+Mean of region containing 408 is 1
+Unioned 92 and 418
+Root of 276 is 276
+Mean of region containing 25 is 1
+Mean of region containing 447 is 1
+Root of 395 is 395
+Mean of region containing 19 is 1
+Root of 53 is 53
+Mean of region containing 216 is 1
+Root of 446 is 446
+Root of 399 is 399
+Root of 115 is 115
+Unioned 315 and 341
+Root of 322 is 24
+Mean of region containing 347 is 1
+Unioned 294 and 220
+Root of 330 is 330
+Mean of region containing 148 is 1
+Mean of region containing 35 is 1
+Root of 111 is 111
+Mean of region containing 432 is 1
+Mean of region containing 208 is 1
+Mean of region containing 216 is 1
+Mean of region containing 32 is 1
+Root of 221 is 221
+Unioned 98 and 405
+Mean of region containing 61 is 1
+Root of 113 is 113
+Mean of region containing 309 is 1
+Mean of region containing 437 is 1
+Mean of region containing 31 is 1
+Root of 432 is 432
+Mean of region containing 371 is 1
+Mean of region containing 122 is 1
+Unioned 77 and 314
+Mean of region containing 162 is 1
+Root of 319 is 319
+Root of 285 is 285
+Unioned 102 and 310
+Mean of region containing 195 is 1
+Unioned 207 and 135
+Unioned 205 and 133
+Unioned 419 and 349
+Root of 262 is 34
+Root of 363 is 292
+Mean of region containing 426 is 1
+Unioned 402 and 251
+Unioned 341 and 353
+Root of 17 is 17
+Mean of region containing 343 is 1
+Unioned 92 and 61
+Unioned 218 and 379
+Unioned 50 and 124
+Unioned 161 and 58
+Mean of region containing 343 is 1
+Mean of region containing 354 is 1
+Mean of region containing 378 is 1
+Root of 342 is 342
+Unioned 38 and 43
+Root of 93 is 93
+Mean of region containing 225 is 1
+Unioned 2 and 47
+Unioned 250 and 405
+Mean of region containing 138 is 1
+Mean of region containing 288 is 1
+Unioned 184 and 385
+Root of 386 is 386
+Mean of region containing 424 is 1
+Mean of region containing 39 is 1
+Unioned 27 and 323
+Root of 415 is 415
+Mean of region containing 177 is 1
+Unioned 66 and 149
+Mean of region containing 163 is 1
+Root of 168 is 168
+Unioned 16 and 406
+Root of 439 is 439
+Root of 139 is 378
+Root of 343 is 343
+Unioned 205 and 147
+Unioned 119 and 407
+Mean of region containing 40 is 1
+Unioned 217 and 437
+Mean of region containing 346 is 1
+Mean of region containing 307 is 1
+Mean of region containing 428 is 1
+Mean of region containing 172 is 1
+Root of 426 is 207
+Root of 37 is 37
+Unioned 9 and 366
+Unioned 191 and 80
+Root of 12 is 12
+Mean of region containing 1 is 1
+Root of 381 is 381
+Mean of region containing 107 is 1
+Mean of region containing 274 is 1
+Unioned 105 and 107
+Root of 205 is 378
+Mean of region containing 356 is 1
+Unioned 68 and 139
+Mean of region containing 264 is 1
+Root of 453 is 453
+Unioned 276 and 366
+Unioned 322 and 296
+Root of 279 is 279
+Unioned 143 and 195
+Mean of region containing 182 is 1
+Mean of region containing 102 is 1
+Unioned 327 and 229
+Root of 142 is 142
+Root of 357 is 357
+Mean of region containing 105 is 1
+Mean of region containing 400 is 1
+Mean of region containing 218 is 1
+Root of 252 is 170
+Unioned 222 and 253
+Mean of region containing 310 is 1
+Root of 161 is 161
+Unioned 225 and 127
+Mean of region containing 104 is 1
+Unioned 100 and 412
+Mean of region containing 186 is 1
+Mean of region containing 443 is 1
+Mean of region containing 311 is 1
+Mean of region containing 416 is 1
+Unioned 359 and 433
+Unioned 207 and 78
+Unioned 35 and 60
+Root of 220 is 156
+Mean of region containing 119 is 1
+Root of 214 is 214
+Root of 60 is 35
+Unioned 230 and 451
+Unioned 136 and 112
+Unioned 296 and 303
+Mean of region containing 172 is 1
+Mean of region containing 202 is 1
+Unioned 234 and 425
+Root of 361 is 361
+Mean of region containing 327 is 1
+Root of 112 is 125
+Unioned 84 and 348
+Mean of region containing 374 is 1
+Root of 205 is 83
+Unioned 269 and 18
+Mean of region containing 333 is 1
+Unioned 126 and 418
+Unioned 342 and 253
+Mean of region containing 320 is 1
+Unioned 87 and 180
+Unioned 439 and 50
+Mean of region containing 139 is 1
+Mean of region containing 291 is 1
+Unioned 444 and 135
+Unioned 221 and 279
+Unioned 24 and 331
+Root of 305 is 34
+Root of 276 is 9
+Mean of region containing 72 is 1
+Unioned 422 and 285
+Root of 280 is 280
+Root of 420 is 420
+Root of 323 is 27
+Root of 360 is 83
+Mean of region containing 256 is 1
+Root of 76 is 76
+Mean of region containing 371 is 1
+Mean of region containing 307 is 1
+Unioned 195 and 71
+Root of 45 is 45
+Unioned 308 and 355
+Unioned 166 and 180
+Unioned 342 and 50
+Unioned 39 and 394
+Mean of region containing 313 is 1
+Root of 106 is 83
+Unioned 178 and 43
+Mean of region containing 163 is 1
+Root of 65 is 65
+Unioned 232 and 47
+Unioned 298 and 380
+Root of 357 is 357
+Root of 366 is 9
+Unioned 386 and 367
+Root of 62 is 62
+Unioned 176 and 168
+Mean of region containing 336 is 1
+Root of 271 is 271
+Root of 97 is 97
+Mean of region containing 268 is 1
+Root of 15 is 15
+Mean of region containing 365 is 1
+Unioned 411 and 191
+Unioned 430 and 348
+Unioned 243 and 395
+Mean of region containing 161 is 1
+Mean of region containing 24 is 1
+Mean of region containing 238 is 1
+Unioned 326 and 27
+Root of 339 is 339
+Mean of region containing 397 is 1
+Unioned 61 and 409
+Unioned 365 and 400
+Unioned 221 and 228
+Root of 380 is 318
+Root of 422 is 285
+Mean of region containing 443 is 1
+Unioned 173 and 395
+Unioned 434 and 91
+Unioned 176 and 434
+Unioned 327 and 158
+Unioned 332 and 194
+Root of 146 is 146
+Root of 132 is 132
+Unioned 421 and 317
+Unioned 422 and 223
+Root of 150 is 150
+Unioned 429 and 48
+Mean of region containing 41 is 1
+Mean of region containing 120 is 1
+Mean of region containing 229 is 1
+Mean of region containing 344 is 1
+Root of 438 is 438
+Root of 129 is 129
+Root of 289 is 289
+Root of 65 is 65
+Unioned 227 and 78
+Root of 428 is 428
+Mean of region containing 118 is 1
+Unioned 9 and 112
+Mean of region containing 40 is 1
+Root of 439 is 50
+Root of 135 is 207
+Unioned 242 and 229
+Root of 397 is 397
+Root of 425 is 234
+Root of 24 is 24
+Mean of region containing 355 is 1
+Unioned 118 and 391
+Root of 263 is 83
+Mean of region containing 449 is 1
+Unioned 20 and 423
+Unioned 383 and 316
+Mean of region containing 26 is 1
+Mean of region containing 417 is 1
+Root of 5 is 2
+Mean of region containing 435 is 1
+Root of 291 is 291
+Unioned 194 and 64
+Root of 79 is 79
+Unioned 373 and 76
+Root of 191 is 80
+Root of 3 is 3
+Unioned 79 and 145
+Mean of region containing 441 is 1
+Root of 401 is 401
+Unioned 353 and 50
+Mean of region containing 52 is 1
+Unioned 319 and 445
+Mean of region containing 194 is 1
+Mean of region containing 372 is 1
+Unioned 376 and 91
+Mean of region containing 454 is 1
+Unioned 83 and 134
+Unioned 173 and 454
+Root of 274 is 274
+Unioned 257 and 200
+Mean of region containing 267 is 1
+Mean of region containing 141 is 1
+Mean of region containing 137 is 1
+Mean of region containing 254 is 1
+Unioned 258 and 401
+Unioned 307 and 285
+Mean of region containing 372 is 1
+Unioned 370 and 77
+Mean of region containing 230 is 1
+Root of 403 is 403
+Mean of region containing 446 is 1
+Root of 318 is 318
+Mean of region containing 265 is 1
+Root of 380 is 318
+Unioned 394 and 104
+Mean of region containing 122 is 1
+Root of 355 is 236
+Mean of region containing 429 is 1
+Unioned 392 and 33
+Mean of region containing 186 is 1
+Mean of region containing 16 is 1
+Unioned 316 and 146
+Mean of region containing 297 is 1
+Unioned 382 and 332
+Root of 80 is 80
+Unioned 107 and 66
+Root of 165 is 80
+Unioned 205 and 206
+Mean of region containing 357 is 1
+Root of 260 is 260
+Root of 148 is 116
+Mean of region containing 276 is 1
+Mean of region containing 443 is 1
+Mean of region containing 115 is 1
+Root of 33 is 33
+Mean of region containing 416 is 1
+Root of 185 is 185
+Root of 340 is 24
+Mean of region containing 53 is 1
+Mean of region containing 294 is 1
+Unioned 333 and 123
+Root of 39 is 104
+Unioned 2 and 62
+Unioned 204 and 9
+Root of 21 is 21
+Unioned 370 and 192
+Root of 236 is 236
+Mean of region containing 91 is 1
+Unioned 427 and 291
+Root of 197 is 197
+Mean of region containing 176 is 1
+Root of 416 is 416
+Mean of region containing 265 is 1
+Unioned 392 and 70
+Mean of region containing 175 is 1
+Mean of region containing 80 is 1
+Mean of region containing 166 is 1
+Mean of region containing 26 is 1
+Root of 233 is 233
+Root of 97 is 97
+Root of 192 is 49
+Root of 128 is 128
+Unioned 220 and 429
+Mean of region containing 219 is 1
+Unioned 146 and 342
+Unioned 395 and 169
+Unioned 394 and 330
+Mean of region containing 19 is 1
+Root of 86 is 86
+Mean of region containing 119 is 1
+Root of 422 is 83
+Root of 398 is 83
+Root of 114 is 114
+Root of 50 is 50
+Unioned 265 and 448
+Mean of region containing 415 is 1
+Mean of region containing 47 is 1
+Root of 304 is 86
+Root of 396 is 396
+Root of 182 is 182
+Unioned 244 and 11
+Unioned 4 and 213
+Unioned 147 and 387
+Mean of region containing 274 is 1
+Root of 399 is 399
+Root of 332 is 194
+Mean of region containing 8 is 1
+Root of 120 is 120
+Unioned 415 and 23
+Mean of region containing 37 is 1
+Unioned 139 and 63
+Unioned 132 and 47
+Mean of region containing 374 is 1
+Mean of region containing 431 is 1
+Root of 48 is 156
+Root of 325 is 325
+Mean of region containing 166 is 1
+Mean of region containing 246 is 1
+Unioned 105 and 102
+Unioned 160 and 321
+Mean of region containing 365 is 1
+Unioned 446 and 106
+Unioned 123 and 97
+Root of 336 is 336
+Unioned 377 and 222
+Root of 83 is 83
+Unioned 276 and 191
+Mean of region containing 83 is 1
+Mean of region containing 315 is 1
+Root of 390 is 318
+Unioned 228 and 224
+Mean of region containing 397 is 1
+Root of 47 is 2
+Unioned 360 and 10
+Root of 135 is 207
+Unioned 120 and 176
+Root of 306 is 306
+Unioned 287 and 362
+Root of 159 is 159
+Mean of region containing 280 is 1
+Root of 231 is 231
+Mean of region containing 389 is 1
+Root of 67 is 67
+Root of 27 is 27
+Root of 67 is 67
+Unioned 91 and 406
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 441 is 1
+Root of 344 is 344
+Unioned 183 and 115
+Unioned 196 and 325
+Unioned 358 and 224
+Root of 140 is 140
+Unioned 269 and 229
+Root of 438 is 438
+Root of 281 is 281
+Root of 269 is 100
+Mean of region containing 308 is 1
+Unioned 90 and 198
+Root of 194 is 194
+Mean of region containing 214 is 1
+Unioned 394 and 35
+Unioned 109 and 242
+Root of 304 is 86
+Unioned 241 and 31
+Mean of region containing 123 is 1
+Root of 395 is 86
+Mean of region containing 69 is 1
+Root of 418 is 116
+Root of 450 is 80
+Unioned 430 and 141
+Root of 49 is 49
+Mean of region containing 133 is 1
+Unioned 255 and 359
+Unioned 172 and 189
+Mean of region containing 231 is 1
+Mean of region containing 328 is 1
+Root of 83 is 83
+Mean of region containing 336 is 1
+Root of 121 is 121
+Mean of region containing 312 is 1
+Unioned 450 and 297
+Root of 344 is 344
+Unioned 282 and 430
+Mean of region containing 418 is 1
+Unioned 441 and 152
+Mean of region containing 109 is 1
+Unioned 428 and 28
+Root of 262 is 34
+Root of 257 is 200
+Unioned 86 and 439
+Root of 243 is 50
+Unioned 239 and 313
+Unioned 330 and 107
+Mean of region containing 369 is 1
+Root of 278 is 80
+Root of 77 is 49
+Root of 289 is 289
+Mean of region containing 448 is 1
+Root of 196 is 196
+Root of 131 is 131
+Unioned 399 and 387
+Mean of region containing 232 is 1
+Mean of region containing 106 is 1
+Mean of region containing 162 is 1
+Unioned 289 and 315
+Root of 449 is 449
+Root of 316 is 50
+Root of 54 is 83
+Unioned 172 and 93
+Unioned 305 and 20
+Root of 8 is 80
+Unioned 98 and 314
+Unioned 344 and 180
+Unioned 263 and 362
+Root of 400 is 104
+Root of 197 is 197
+Root of 180 is 80
+Root of 346 is 346
+Mean of region containing 260 is 1
+Root of 336 is 336
+Unioned 141 and 43
+Mean of region containing 423 is 1
+Root of 400 is 104
+Root of 64 is 194
+Unioned 346 and 75
+Unioned 64 and 304
+Root of 310 is 104
+Mean of region containing 280 is 1
+Unioned 363 and 109
+Root of 395 is 50
+Mean of region containing 152 is 1
+Unioned 183 and 249
+Root of 295 is 80
+Mean of region containing 136 is 1
+Mean of region containing 249 is 1
+Unioned 388 and 413
+Root of 351 is 351
+Root of 221 is 221
+Mean of region containing 54 is 1
+Mean of region containing 353 is 1
+Root of 118 is 118
+Root of 135 is 207
+Root of 172 is 80
+Unioned 438 and 289
+Unioned 89 and 287
+Mean of region containing 105 is 1
+Unioned 131 and 337
+Unioned 436 and 8
+Root of 25 is 25
+Unioned 47 and 239
+Root of 115 is 23
+Mean of region containing 29 is 1
+Root of 35 is 104
+Unioned 410 and 322
+Mean of region containing 268 is 1
+Unioned 102 and 4
+Unioned 420 and 65
+Unioned 79 and 218
+Root of 274 is 274
+Root of 328 is 328
+Unioned 29 and 206
+Unioned 17 and 307
+Root of 28 is 34
+Mean of region containing 171 is 1
+Unioned 217 and 274
+Mean of region containing 112 is 1
+Mean of region containing 44 is 1
+Mean of region containing 260 is 1
+Root of 267 is 267
+Unioned 385 and 55
+Unioned 242 and 282
+Root of 51 is 215
+Unioned 172 and 332
+Mean of region containing 140 is 1
+Unioned 241 and 373
+Unioned 311 and 194
+Root of 44 is 44
+Unioned 6 and 362
+Unioned 224 and 20
+Mean of region containing 230 is 1
+Mean of region containing 37 is 1
+Root of 307 is 83
+Root of 61 is 116
+Mean of region containing 105 is 1
+Mean of region containing 430 is 1
+Mean of region containing 411 is 1
+Mean of region containing 198 is 1
+Mean of region containing 149 is 1
+Unioned 205 and 351
+Root of 124 is 80
+Root of 228 is 34
+Root of 109 is 84
+Root of 77 is 84
+Mean of region containing 429 is 1
+Mean of region containing 313 is 1
+Mean of region containing 159 is 1
+Root of 49 is 84
+Unioned 10 and 272
+Root of 75 is 69
+Mean of region containing 432 is 1
+Mean of region containing 249 is 1
+Mean of region containing 250 is 1
+Root of 40 is 40
+Unioned 72 and 88
+Unioned 239 and 221
+Mean of region containing 427 is 1
+Unioned 139 and 125
+Mean of region containing 377 is 1
+Mean of region containing 67 is 1
+Root of 440 is 440
+Root of 428 is 34
+Unioned 37 and 225
+Root of 164 is 84
+Root of 257 is 200
+Unioned 193 and 429
+Root of 365 is 104
+Root of 117 is 80
+Unioned 287 and 242
+Mean of region containing 414 is 1
+Mean of region containing 352 is 1
+Unioned 237 and 398
+Mean of region containing 67 is 1
+Mean of region containing 358 is 1
+Root of 145 is 80
+Root of 387 is 80
+Unioned 433 and 211
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 69 is 1
+Root of 31 is 31
+Unioned 123 and 424
+Mean of region containing 385 is 1
+Root of 188 is 14
+Root of 261 is 261
+Mean of region containing 405 is 1
+Root of 99 is 80
+Mean of region containing 208 is 1
+Unioned 269 and 221
+Mean of region containing 238 is 1
+Unioned 422 and 296
+Root of 111 is 111
+Root of 428 is 80
+Unioned 125 and 413
+Error: Attempted to union a region with itself (region 80)
+Unioned 357 and 34
+Mean of region containing 228 is 1
+Root of 314 is 80
+Root of 213 is 104
+Root of 435 is 80
+Mean of region containing 310 is 1
+Unioned 301 and 153
+Unioned 266 and 12
+Root of 265 is 265
+Root of 400 is 104
+Error: Attempted to union a region with itself (region 80)
+Root of 187 is 14
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 325 is 1
+Mean of region containing 6 is 1
+Unioned 14 and 134
+Root of 73 is 73
+Mean of region containing 390 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 440 is 1
+Mean of region containing 76 is 1
+Mean of region containing 173 is 1
+Unioned 375 and 348
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 161 is 1
+Mean of region containing 87 is 1
+Unioned 20 and 386
+Error: Attempted to union a region with itself (region 80)
+Root of 136 is 80
+Root of 345 is 345
+Root of 230 is 80
+Mean of region containing 228 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 223 is 1
+Root of 268 is 268
+Unioned 56 and 90
+Error: Attempted to union a region with itself (region 80)
+Unioned 67 and 385
+Unioned 424 and 152
+Mean of region containing 308 is 1
+Mean of region containing 206 is 1
+Root of 335 is 80
+Root of 18 is 80
+Root of 248 is 248
+Root of 168 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 326 is 27
+Unioned 251 and 11
+Root of 116 is 80
+Mean of region containing 443 is 1
+Root of 317 is 144
+Unioned 362 and 199
+Mean of region containing 189 is 1
+Unioned 239 and 170
+Unioned 58 and 429
+Unioned 26 and 260
+Root of 51 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 354 is 1
+Mean of region containing 412 is 1
+Mean of region containing 395 is 1
+Unioned 37 and 21
+Root of 431 is 431
+Unioned 2 and 256
+Unioned 179 and 157
+Root of 433 is 80
+Mean of region containing 412 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 391 is 1
+Root of 353 is 80
+Mean of region containing 242 is 1
+Mean of region containing 65 is 1
+Unioned 136 and 217
+Unioned 443 and 314
+Mean of region containing 400 is 1
+Mean of region containing 164 is 1
+Root of 282 is 80
+Unioned 367 and 103
+Root of 212 is 80
+Root of 444 is 207
+Mean of region containing 424 is 1
+Root of 38 is 80
+Mean of region containing 123 is 1
+Mean of region containing 383 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 400 is 104
+Mean of region containing 65 is 1
+Root of 30 is 30
+Error: Attempted to union a region with itself (region 80)
+Root of 26 is 26
+Mean of region containing 254 is 1
+Root of 130 is 130
+Unioned 223 and 1
+Error: Attempted to union a region with itself (region 80)
+Root of 145 is 80
+Mean of region containing 244 is 1
+Error: Attempted to union a region with itself (region 80)
+Unioned 221 and 56
+Unioned 281 and 130
+Mean of region containing 29 is 1
+Root of 270 is 270
+Unioned 221 and 247
+Unioned 367 and 15
+Error: Attempted to union a region with itself (region 80)
+Root of 210 is 210
+Unioned 216 and 25
+Unioned 212 and 208
+Mean of region containing 66 is 1
+Root of 147 is 80
+Root of 333 is 80
+Mean of region containing 53 is 1
+Root of 451 is 80
+Mean of region containing 169 is 1
+Unioned 87 and 115
+Root of 285 is 80
+Unioned 432 and 251
+Mean of region containing 7 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 122 is 122
+Mean of region containing 164 is 1
+Mean of region containing 287 is 1
+Mean of region containing 339 is 1
+Root of 310 is 104
+Root of 440 is 440
+Mean of region containing 284 is 1
+Mean of region containing 24 is 1
+Mean of region containing 451 is 1
+Root of 145 is 80
+Unioned 423 and 325
+Mean of region containing 82 is 1
+Unioned 381 and 363
+Mean of region containing 274 is 1
+Unioned 190 and 54
+Root of 191 is 80
+Root of 351 is 80
+Mean of region containing 407 is 1
+Root of 80 is 80
+Root of 212 is 80
+Unioned 359 and 203
+Mean of region containing 288 is 1
+Mean of region containing 376 is 1
+Root of 45 is 45
+Mean of region containing 269 is 1
+Mean of region containing 173 is 1
+Root of 356 is 80
+Root of 67 is 67
+Root of 415 is 80
+Mean of region containing 42 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 3 is 1
+Mean of region containing 26 is 1
+Error: Attempted to union a region with itself (region 80)
+Unioned 207 and 163
+Error: Attempted to union a region with itself (region 80)
+Root of 230 is 80
+Unioned 264 and 377
+Root of 423 is 80
+Mean of region containing 211 is 1
+Root of 116 is 80
+Root of 333 is 80
+Mean of region containing 268 is 1
+Unioned 198 and 306
+Root of 338 is 80
+Unioned 110 and 69
+Root of 4 is 104
+Root of 178 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 126 is 1
+Root of 48 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 403 is 403
+Mean of region containing 274 is 1
+Root of 196 is 80
+Unioned 119 and 95
+Mean of region containing 165 is 1
+Root of 149 is 104
+Root of 206 is 80
+Root of 174 is 80
+Unioned 107 and 7
+Unioned 63 and 73
+Unioned 27 and 294
+Mean of region containing 137 is 1
+Mean of region containing 16 is 1
+Error: Attempted to union a region with itself (region 80)
+Unioned 153 and 445
+Root of 269 is 80
+Mean of region containing 125 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 8 is 80
+Mean of region containing 241 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 154 is 80
+Unioned 12 and 418
+Root of 369 is 80
+Mean of region containing 337 is 1
+Mean of region containing 439 is 1
+Root of 24 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 361 is 361
+Mean of region containing 430 is 1
+Unioned 231 and 166
+Unioned 98 and 258
+Unioned 198 and 129
+Mean of region containing 229 is 1
+Unioned 281 and 148
+Mean of region containing 17 is 1
+Unioned 326 and 65
+Unioned 19 and 361
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 193 is 80
+Mean of region containing 161 is 1
+Unioned 269 and 128
+Mean of region containing 448 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 39 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 38 is 80
+Root of 217 is 80
+Root of 320 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 206 is 80
+Unioned 111 and 337
+Root of 318 is 80
+Unioned 302 and 326
+Mean of region containing 66 is 1
+Mean of region containing 220 is 1
+Mean of region containing 258 is 1
+Unioned 435 and 319
+Error: Attempted to union a region with itself (region 80)
+Root of 358 is 80
+Mean of region containing 91 is 1
+Mean of region containing 125 is 1
+Unioned 142 and 87
+Unioned 241 and 210
+Mean of region containing 70 is 1
+Root of 256 is 80
+Unioned 372 and 364
+Error: Attempted to union a region with itself (region 80)
+Unioned 222 and 241
+Mean of region containing 257 is 1
+Unioned 107 and 165
+Error: Attempted to union a region with itself (region 80)
+Unioned 195 and 209
+Root of 297 is 80
+Root of 231 is 80
+Unioned 346 and 243
+Unioned 343 and 151
+Root of 443 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 320 is 1
+Mean of region containing 276 is 1
+Mean of region containing 441 is 1
+Root of 408 is 408
+Mean of region containing 249 is 1
+Root of 122 is 122
+Root of 233 is 233
+Mean of region containing 278 is 1
+Mean of region containing 142 is 1
+Root of 204 is 80
+Mean of region containing 281 is 1
+Mean of region containing 284 is 1
+Mean of region containing 0 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 18 is 80
+Mean of region containing 336 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 122 is 1
+Mean of region containing 264 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 321 is 80
+Error: Attempted to union a region with itself (region 80)
+Unioned 248 and 450
+Root of 426 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 78 is 1
+Root of 321 is 80
+Root of 401 is 80
+Unioned 361 and 288
+Mean of region containing 105 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 310 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 405 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 266 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 19 is 80
+Root of 144 is 144
+Error: Attempted to union a region with itself (region 80)
+Root of 267 is 267
+Error: Attempted to union a region with itself (region 80)
+Root of 109 is 80
+Unioned 144 and 212
+Error: Attempted to union a region with itself (region 80)
+Unioned 89 and 245
+Mean of region containing 45 is 1
+Root of 423 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 87 is 80
+Mean of region containing 61 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 436 is 1
+Root of 295 is 80
+Mean of region containing 39 is 1
+Unioned 155 and 301
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 32 is 1
+Root of 236 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 354 is 59
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 34 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 312 is 1
+Unioned 103 and 26
+Mean of region containing 158 is 1
+Mean of region containing 312 is 1
+Unioned 88 and 280
+Mean of region containing 375 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 337 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 432 is 67
+Mean of region containing 100 is 1
+Mean of region containing 252 is 1
+Root of 310 is 80
+Root of 91 is 80
+Mean of region containing 20 is 1
+Root of 413 is 80
+Root of 263 is 80
+Root of 379 is 80
+Unioned 399 and 233
+Error: Attempted to union a region with itself (region 80)
+Root of 268 is 268
+Root of 254 is 254
+Root of 223 is 80
+Mean of region containing 256 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 193 is 1
+Root of 422 is 80
+Root of 412 is 80
+Mean of region containing 115 is 1
+Mean of region containing 62 is 1
+Mean of region containing 52 is 1
+Root of 4 is 80
+Error: Attempted to union a region with itself (region 80)
+Unioned 417 and 357
+Root of 262 is 80
+Mean of region containing 180 is 1
+Root of 111 is 80
+Mean of region containing 167 is 1
+Unioned 11 and 260
+Mean of region containing 336 is 1
+Mean of region containing 29 is 1
+Mean of region containing 171 is 1
+Unioned 340 and 36
+Mean of region containing 246 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 164 is 1
+Mean of region containing 192 is 1
+Unioned 186 and 34
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 386 is 1
+Mean of region containing 401 is 1
+Root of 379 is 80
+Root of 245 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 95 is 119
+Mean of region containing 328 is 1
+Mean of region containing 408 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 227 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 53 is 53
+Unioned 346 and 261
+Root of 91 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 59 is 1
+Root of 265 is 265
+Unioned 444 and 324
+Mean of region containing 130 is 1
+Mean of region containing 287 is 1
+Mean of region containing 163 is 1
+Root of 26 is 80
+Root of 340 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 324 is 1
+Root of 214 is 214
+Error: Attempted to union a region with itself (region 80)
+Root of 443 is 80
+Root of 51 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 70 is 1
+Mean of region containing 243 is 1
+Root of 128 is 80
+Root of 349 is 349
+Root of 195 is 80
+Root of 238 is 238
+Root of 165 is 80
+Root of 120 is 80
+Mean of region containing 86 is 1
+Mean of region containing 191 is 1
+Root of 172 is 80
+Root of 112 is 80
+Mean of region containing 290 is 1
+Mean of region containing 214 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 134 is 80
+Root of 449 is 449
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 374 is 1
+Mean of region containing 369 is 1
+Unioned 343 and 20
+Mean of region containing 425 is 1
+Mean of region containing 250 is 1
+Mean of region containing 148 is 1
+Mean of region containing 198 is 1
+Root of 57 is 57
+Mean of region containing 21 is 1
+Root of 272 is 80
+Root of 99 is 80
+Mean of region containing 5 is 1
+Mean of region containing 335 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 380 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 56 is 1
+Root of 366 is 80
+Root of 68 is 80
+Root of 425 is 234
+Root of 38 is 80
+Root of 0 is 0
+Root of 6 is 80
+Error: Attempted to union a region with itself (region 80)
+Unioned 89 and 13
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 120 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 336 is 1
+Root of 366 is 80
+Mean of region containing 244 is 1
+Unioned 45 and 78
+Root of 23 is 80
+Mean of region containing 58 is 1
+Mean of region containing 448 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 233 is 1
+Root of 431 is 431
+Mean of region containing 283 is 1
+Mean of region containing 249 is 1
+Root of 214 is 214
+Mean of region containing 450 is 1
+Unioned 83 and 270
+Mean of region containing 21 is 1
+Mean of region containing 365 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 52 is 1
+Mean of region containing 252 is 1
+Root of 119 is 119
+Mean of region containing 273 is 1
+Root of 46 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 54 is 80
+Root of 210 is 80
+Root of 424 is 80
+Root of 194 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 337 is 80
+Mean of region containing 265 is 1
+Root of 26 is 80
+Root of 301 is 80
+Root of 407 is 119
+Root of 204 is 80
+Mean of region containing 74 is 1
+Root of 374 is 374
+Error: Attempted to union a region with itself (region 80)
+Root of 256 is 80
+Unioned 260 and 372
+Mean of region containing 318 is 1
+Root of 111 is 80
+Root of 216 is 25
+Root of 411 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 263 is 1
+Unioned 213 and 389
+Unioned 225 and 223
+Root of 340 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 264 is 1
+Unioned 240 and 200
+Mean of region containing 257 is 1
+Root of 230 is 80
+Unioned 173 and 181
+Error: Attempted to union a region with itself (region 80)
+Root of 203 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 301 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 356 is 80
+Mean of region containing 176 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 432 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 329 is 1
+Mean of region containing 127 is 1
+Root of 248 is 80
+Root of 390 is 80
+Mean of region containing 318 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 390 is 1
+Root of 91 is 80
+Mean of region containing 351 is 1
+Mean of region containing 4 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 394 is 80
+Root of 215 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 12 is 1
+Mean of region containing 448 is 1
+Mean of region containing 6 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 120 is 1
+Root of 122 is 122
+Root of 265 is 265
+Root of 341 is 80
+Root of 424 is 80
+Root of 186 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 277 is 1
+Mean of region containing 9 is 1
+Root of 67 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 9 is 80
+Unioned 306 and 175
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 124 is 80
+Root of 314 is 80
+Mean of region containing 388 is 1
+Root of 194 is 80
+Root of 52 is 80
+Root of 191 is 80
+Root of 177 is 177
+Mean of region containing 122 is 1
+Mean of region containing 63 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 313 is 1
+Unioned 122 and 82
+Error: Attempted to union a region with itself (region 80)
+Root of 381 is 80
+Root of 439 is 80
+Mean of region containing 210 is 1
+Mean of region containing 113 is 1
+Root of 117 is 80
+Unioned 235 and 213
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 139 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Unioned 162 and 163
+Mean of region containing 440 is 1
+Unioned 371 and 284
+Root of 7 is 80
+Root of 13 is 80
+Mean of region containing 413 is 1
+Mean of region containing 302 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 106 is 80
+Mean of region containing 163 is 1
+Unioned 61 and 396
+Mean of region containing 145 is 1
+Unioned 156 and 201
+Mean of region containing 84 is 1
+Mean of region containing 318 is 1
+Mean of region containing 152 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 322 is 1
+Unioned 423 and 397
+Root of 137 is 137
+Mean of region containing 79 is 1
+Root of 336 is 336
+Root of 408 is 408
+Mean of region containing 324 is 1
+Unioned 113 and 9
+Unioned 407 and 86
+Mean of region containing 333 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 372 is 80
+Root of 322 is 80
+Root of 371 is 284
+Mean of region containing 431 is 1
+Mean of region containing 291 is 1
+Unioned 138 and 174
+Unioned 453 and 305
+Mean of region containing 443 is 1
+Unioned 157 and 452
+Error: Attempted to union a region with itself (region 80)
+Root of 129 is 80
+Root of 117 is 80
+Mean of region containing 98 is 1
+Unioned 246 and 266
+Mean of region containing 119 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 2 is 1
+Root of 175 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 334 is 1
+Mean of region containing 424 is 1
+Mean of region containing 323 is 1
+Root of 303 is 80
+Mean of region containing 114 is 1
+Unioned 202 and 385
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 116 is 1
+Root of 240 is 200
+Root of 401 is 80
+Root of 444 is 80
+Unioned 85 and 360
+Mean of region containing 199 is 1
+Root of 352 is 80
+Unioned 173 and 238
+Mean of region containing 370 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 343 is 1
+Mean of region containing 197 is 1
+Root of 197 is 80
+Unioned 399 and 416
+Root of 180 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 187 is 80
+Unioned 309 and 334
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 426 is 1
+Root of 130 is 80
+Root of 33 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 394 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 393 is 1
+Root of 106 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 346 is 1
+Mean of region containing 52 is 1
+Mean of region containing 347 is 1
+Root of 149 is 80
+Mean of region containing 164 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 40 is 1
+Root of 451 is 80
+Unioned 412 and 404
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Unioned 354 and 281
+Root of 258 is 80
+Root of 320 is 80
+Root of 284 is 284
+Root of 32 is 32
+Error: Attempted to union a region with itself (region 80)
+Root of 70 is 80
+Mean of region containing 425 is 1
+Unioned 293 and 157
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 438 is 80
+Mean of region containing 139 is 1
+Root of 434 is 80
+Root of 267 is 267
+Mean of region containing 12 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 358 is 1
+Root of 342 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 278 is 80
+Root of 88 is 80
+Unioned 53 and 67
+Root of 46 is 80
+Mean of region containing 218 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 411 is 1
+Mean of region containing 337 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 303 is 80
+Root of 240 is 200
+Unioned 205 and 408
+Error: Attempted to union a region with itself (region 80)
+Root of 437 is 80
+Unioned 122 and 300
+Mean of region containing 217 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 397 is 80
+Mean of region containing 193 is 1
+Root of 45 is 80
+Root of 412 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 437 is 80
+Mean of region containing 266 is 1
+Root of 203 is 80
+Mean of region containing 448 is 1
+Mean of region containing 181 is 1
+Root of 279 is 80
+Mean of region containing 324 is 1
+Mean of region containing 160 is 1
+Root of 154 is 80
+Mean of region containing 439 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 270 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 189 is 80
+Root of 19 is 80
+Mean of region containing 176 is 1
+Mean of region containing 45 is 1
+Root of 256 is 80
+Root of 248 is 80
+Root of 357 is 80
+Mean of region containing 437 is 1
+Mean of region containing 62 is 1
+Root of 19 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 313 is 80
+Root of 347 is 80
+Mean of region containing 228 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 49 is 80
+Mean of region containing 106 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 57 is 1
+Mean of region containing 192 is 1
+Mean of region containing 76 is 1
+Root of 26 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 33 is 80
+Mean of region containing 206 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 261 is 1
+Mean of region containing 228 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 72 is 1
+Mean of region containing 347 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 82 is 1
+Mean of region containing 184 is 1
+Mean of region containing 29 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 213 is 1
+Root of 215 is 80
+Mean of region containing 164 is 1
+Error: Attempted to union a region with itself (region 80)
+Unioned 365 and 393
+Root of 151 is 80
+Mean of region containing 320 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 183 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 184 is 1
+Mean of region containing 38 is 1
+Mean of region containing 418 is 1
+Mean of region containing 403 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 420 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 2 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 413 is 1
+Root of 241 is 80
+Mean of region containing 254 is 1
+Mean of region containing 257 is 1
+Root of 299 is 299
+Root of 395 is 80
+Mean of region containing 129 is 1
+Mean of region containing 209 is 1
+Mean of region containing 29 is 1
+Root of 351 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 289 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 127 is 80
+Root of 100 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 233 is 1
+Root of 18 is 80
+Root of 64 is 80
+Root of 432 is 80
+Root of 193 is 80
+Root of 394 is 80
+Root of 263 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 366 is 1
+Root of 426 is 80
+Root of 24 is 80
+Mean of region containing 152 is 1
+Root of 220 is 80
+Root of 23 is 80
+Root of 106 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 349 is 349
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 3 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 101 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 25 is 25
+Mean of region containing 238 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 201 is 80
+Root of 116 is 80
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 200 is 1
+Unioned 303 and 449
+Mean of region containing 433 is 1
+Mean of region containing 134 is 1
+Mean of region containing 149 is 1
+Unioned 70 and 329
+Root of 95 is 80
+Mean of region containing 0 is 1
+Unioned 269 and 200
+Root of 293 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 123 is 1
+Mean of region containing 106 is 1
+Mean of region containing 346 is 1
+Mean of region containing 419 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 57 is 1
+Mean of region containing 431 is 1
+Root of 318 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 105 is 1
+Root of 162 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 130 is 80
+Mean of region containing 356 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 432 is 1
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Error: Attempted to union a region with itself (region 80)
+Root of 289 is 80
+Mean of region containing 48 is 1
+Root of 318 is 80
+Mean of region containing 380 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 120 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 390 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 203 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 285 is 1
+Mean of region containing 201 is 1
+Mean of region containing 244 is 1
+Root of 182 is 182
+Root of 51 is 80
+Error: Attempted to union a region with itself (region 80)
+Unioned 378 and 268
+Mean of region containing 41 is 1
+Error: Attempted to union a region with itself (region 80)
+Unioned 32 and 293
+Mean of region containing 391 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 288 is 1
+Mean of region containing 281 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 204 is 80
+Mean of region containing 304 is 1
+Root of 113 is 80
+Root of 315 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 389 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 403 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 360 is 1
+Mean of region containing 312 is 1
+Mean of region containing 176 is 1
+Unioned 108 and 12
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 185 is 1
+Root of 174 is 80
+Unioned 414 and 82
+Root of 221 is 80
+Error: Attempted to union a region with itself (region 80)
+Unioned 127 and 284
+Mean of region containing 207 is 1
+Root of 168 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 410 is 1
+Root of 41 is 41
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 374 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 249 is 80
+Mean of region containing 123 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 132 is 80
+Root of 199 is 80
+Mean of region containing 296 is 1
+Root of 285 is 80
+Root of 305 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 147 is 1
+Root of 25 is 25
+Mean of region containing 350 is 1
+Root of 187 is 80
+Mean of region containing 318 is 1
+Root of 317 is 80
+Unioned 216 and 252
+Root of 18 is 80
+Root of 83 is 80
+Unioned 440 and 251
+Unioned 373 and 167
+Root of 81 is 81
+Error: Attempted to union a region with itself (region 80)
+Root of 436 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 384 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 331 is 80
+Mean of region containing 242 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 269 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 376 is 1
+Root of 36 is 80
+Mean of region containing 88 is 1
+Root of 258 is 80
+Root of 326 is 80
+Mean of region containing 75 is 1
+Mean of region containing 400 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 160 is 80
+Error: Attempted to union a region with itself (region 80)
+Root of 216 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 194 is 1
+Root of 417 is 80
+Mean of region containing 172 is 1
+Mean of region containing 192 is 1
+Mean of region containing 316 is 1
+Mean of region containing 80 is 1
+Mean of region containing 441 is 1
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 53 is 1
+Root of 13 is 80
+Mean of region containing 99 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 236 is 80
+Error: Attempted to union a region with itself (region 80)
+Mean of region containing 262 is 1
+Error: Attempted to union a region with itself (region 80)
+Root of 368 is 80
+Mean of region containing 415 is 1
+Region count: 37

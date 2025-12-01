@@ -1,0 +1,1851 @@
+int
+init 455
+mean 386
+mean 10
+mean 232
+find 205
+find 386
+find 178
+mean 363
+union 34 320
+find 378
+union 365 104
+union 133 117
+union 377 212
+union 405 356
+mean 220
+union 136 125
+mean 203
+mean 371
+mean 95
+union 33 297
+union 132 337
+mean 149
+union 150 175
+mean 4
+mean 168
+mean 207
+union 427 415
+union 340 290
+union 369 215
+union 63 334
+union 447 208
+find 227
+mean 224
+union 354 59
+find 117
+mean 229
+union 24 338
+union 22 379
+find 168
+find 66
+find 404
+union 378 384
+mean 332
+find 409
+union 86 173
+find 128
+union 375 236
+find 451
+union 360 106
+mean 82
+mean 206
+mean 144
+mean 58
+union 5 232
+mean 105
+union 161 315
+mean 243
+find 355
+union 165 191
+union 83 230
+mean 137
+union 14 188
+mean 76
+mean 56
+union 387 433
+find 53
+mean 30
+union 378 139
+mean 400
+union 144 317
+union 388 350
+union 262 305
+find 351
+mean 214
+find 76
+find 174
+find 320
+mean 104
+union 375 42
+mean 424
+mean 93
+find 37
+find 133
+union 318 390
+mean 278
+find 411
+union 451 94
+mean 307
+union 106 83
+mean 408
+mean 126
+find 303
+union 333 228
+union 300 50
+union 170 252
+find 169
+union 156 220
+find 243
+find 234
+find 225
+mean 266
+union 426 207
+union 187 188
+find 333
+union 84 250
+find 447
+find 124
+find 176
+mean 271
+mean 441
+find 81
+mean 428
+union 197 256
+union 166 80
+mean 279
+mean 328
+mean 225
+union 209 118
+union 412 19
+mean 216
+union 148 410
+union 249 23
+union 409 410
+mean 223
+mean 46
+mean 234
+find 436
+mean 313
+union 134 54
+union 189 87
+mean 165
+mean 347
+union 450 112
+mean 24
+find 16
+find 253
+find 190
+union 160 369
+union 173 304
+union 86 352
+find 451
+union 318 101
+find 292
+find 73
+find 251
+mean 300
+mean 320
+find 342
+mean 0
+union 277 168
+union 51 160
+union 58 273
+find 280
+union 275 109
+find 260
+union 379 206
+mean 193
+mean 161
+union 398 163
+find 16
+find 148
+mean 385
+mean 255
+find 369
+union 136 8
+union 46 308
+union 435 250
+find 346
+union 249 52
+mean 339
+find 244
+find 67
+find 274
+mean 169
+mean 10
+mean 177
+mean 373
+find 217
+mean 234
+find 264
+union 442 4
+union 434 295
+mean 453
+mean 85
+find 315
+find 156
+mean 63
+union 230 223
+find 230
+union 315 174
+union 107 347
+union 106 68
+mean 431
+union 94 263
+union 6 154
+union 335 2
+find 387
+mean 390
+union 251 67
+find 41
+mean 392
+mean 4
+find 287
+find 229
+union 406 411
+union 46 74
+mean 137
+mean 107
+union 121 199
+mean 134
+mean 19
+find 51
+find 426
+union 286 164
+union 147 378
+union 363 292
+mean 381
+mean 435
+find 334
+union 164 192
+mean 129
+find 311
+union 380 264
+union 259 158
+find 433
+union 322 338
+mean 146
+mean 282
+find 320
+find 253
+find 326
+union 99 141
+mean 59
+mean 88
+union 220 72
+find 6
+union 318 264
+union 398 83
+mean 428
+mean 38
+find 203
+mean 331
+find 413
+union 28 320
+find 21
+mean 161
+find 191
+mean 130
+mean 412
+union 376 278
+union 229 100
+find 220
+find 325
+mean 108
+union 262 320
+union 49 77
+union 75 69
+union 355 375
+find 141
+find 138
+find 54
+mean 272
+find 171
+union 369 350
+mean 118
+find 71
+find 171
+mean 133
+find 37
+find 139
+union 452 321
+find 223
+union 290 296
+union 368 116
+union 92 116
+union 195 38
+mean 446
+find 204
+mean 338
+find 223
+mean 408
+union 92 418
+find 276
+mean 25
+mean 447
+find 395
+mean 19
+find 53
+mean 216
+find 446
+find 399
+find 115
+union 315 341
+find 322
+mean 347
+union 294 220
+find 330
+mean 148
+mean 35
+find 111
+mean 432
+mean 208
+mean 216
+mean 32
+find 221
+union 98 405
+mean 61
+find 113
+mean 309
+mean 437
+mean 31
+find 432
+mean 371
+mean 122
+union 77 314
+mean 162
+find 319
+find 285
+union 102 310
+mean 195
+union 207 135
+union 205 133
+union 419 349
+find 262
+find 363
+mean 426
+union 402 251
+union 341 353
+find 17
+mean 343
+union 92 61
+union 218 379
+union 50 124
+union 161 58
+mean 343
+mean 354
+mean 378
+find 342
+union 38 43
+find 93
+mean 225
+union 2 47
+union 250 405
+mean 138
+mean 288
+union 184 385
+find 386
+mean 424
+mean 39
+union 27 323
+find 415
+mean 177
+union 66 149
+mean 163
+find 168
+union 16 406
+find 439
+find 139
+find 343
+union 205 147
+union 119 407
+mean 40
+union 217 437
+mean 346
+mean 307
+mean 428
+mean 172
+find 426
+find 37
+union 9 366
+union 191 80
+find 12
+mean 1
+find 381
+mean 107
+mean 274
+union 105 107
+find 205
+mean 356
+union 68 139
+mean 264
+find 453
+union 276 366
+union 322 296
+find 279
+union 143 195
+mean 182
+mean 102
+union 327 229
+find 142
+find 357
+mean 105
+mean 400
+mean 218
+find 252
+union 222 253
+mean 310
+find 161
+union 225 127
+mean 104
+union 100 412
+mean 186
+mean 443
+mean 311
+mean 416
+union 359 433
+union 207 78
+union 35 60
+find 220
+mean 119
+find 214
+find 60
+union 230 451
+union 136 112
+union 296 303
+mean 172
+mean 202
+union 234 425
+find 361
+mean 327
+find 112
+union 84 348
+mean 374
+find 205
+union 269 18
+mean 333
+union 126 418
+union 342 253
+mean 320
+union 87 180
+union 439 50
+mean 139
+mean 291
+union 444 135
+union 221 279
+union 24 331
+find 305
+find 276
+mean 72
+union 422 285
+find 280
+find 420
+find 323
+find 360
+mean 256
+find 76
+mean 371
+mean 307
+union 195 71
+find 45
+union 308 355
+union 166 180
+union 342 50
+union 39 394
+mean 313
+find 106
+union 178 43
+mean 163
+find 65
+union 232 47
+union 298 380
+find 357
+find 366
+union 386 367
+find 62
+union 176 168
+mean 336
+find 271
+find 97
+mean 268
+find 15
+mean 365
+union 411 191
+union 430 348
+union 243 395
+mean 161
+mean 24
+mean 238
+union 326 27
+find 339
+mean 397
+union 61 409
+union 365 400
+union 221 228
+find 380
+find 422
+mean 443
+union 173 395
+union 434 91
+union 176 434
+union 327 158
+union 332 194
+find 146
+find 132
+union 421 317
+union 422 223
+find 150
+union 429 48
+mean 41
+mean 120
+mean 229
+mean 344
+find 438
+find 129
+find 289
+find 65
+union 227 78
+find 428
+mean 118
+union 9 112
+mean 40
+find 439
+find 135
+union 242 229
+find 397
+find 425
+find 24
+mean 355
+union 118 391
+find 263
+mean 449
+union 20 423
+union 383 316
+mean 26
+mean 417
+find 5
+mean 435
+find 291
+union 194 64
+find 79
+union 373 76
+find 191
+find 3
+union 79 145
+mean 441
+find 401
+union 353 50
+mean 52
+union 319 445
+mean 194
+mean 372
+union 376 91
+mean 454
+union 83 134
+union 173 454
+find 274
+union 257 200
+mean 267
+mean 141
+mean 137
+mean 254
+union 258 401
+union 307 285
+mean 372
+union 370 77
+mean 230
+find 403
+mean 446
+find 318
+mean 265
+find 380
+union 394 104
+mean 122
+find 355
+mean 429
+union 392 33
+mean 186
+mean 16
+union 316 146
+mean 297
+union 382 332
+find 80
+union 107 66
+find 165
+union 205 206
+mean 357
+find 260
+find 148
+mean 276
+mean 443
+mean 115
+find 33
+mean 416
+find 185
+find 340
+mean 53
+mean 294
+union 333 123
+find 39
+union 2 62
+union 204 9
+find 21
+union 370 192
+find 236
+mean 91
+union 427 291
+find 197
+mean 176
+find 416
+mean 265
+union 392 70
+mean 175
+mean 80
+mean 166
+mean 26
+find 233
+find 97
+find 192
+find 128
+union 220 429
+mean 219
+union 146 342
+union 395 169
+union 394 330
+mean 19
+find 86
+mean 119
+find 422
+find 398
+find 114
+find 50
+union 265 448
+mean 415
+mean 47
+find 304
+find 396
+find 182
+union 244 11
+union 4 213
+union 147 387
+mean 274
+find 399
+find 332
+mean 8
+find 120
+union 415 23
+mean 37
+union 139 63
+union 132 47
+mean 374
+mean 431
+find 48
+find 325
+mean 166
+mean 246
+union 105 102
+union 160 321
+mean 365
+union 446 106
+union 123 97
+find 336
+union 377 222
+find 83
+union 276 191
+mean 83
+mean 315
+find 390
+union 228 224
+mean 397
+find 47
+union 360 10
+find 135
+union 120 176
+find 306
+union 287 362
+find 159
+mean 280
+find 231
+mean 389
+find 67
+find 27
+find 67
+union 91 406
+union 366 165
+mean 441
+find 344
+union 183 115
+union 196 325
+union 358 224
+find 140
+union 269 229
+find 438
+find 281
+find 269
+mean 308
+union 90 198
+find 194
+mean 214
+union 394 35
+union 109 242
+find 304
+union 241 31
+mean 123
+find 395
+mean 69
+find 418
+find 450
+union 430 141
+find 49
+mean 133
+union 255 359
+union 172 189
+mean 231
+mean 328
+find 83
+mean 336
+find 121
+mean 312
+union 450 297
+find 344
+union 282 430
+mean 418
+union 441 152
+mean 109
+union 428 28
+find 262
+find 257
+union 86 439
+find 243
+union 239 313
+union 330 107
+mean 369
+find 278
+find 77
+find 289
+mean 448
+find 196
+find 131
+union 399 387
+mean 232
+mean 106
+mean 162
+union 289 315
+find 449
+find 316
+find 54
+union 172 93
+union 305 20
+find 8
+union 98 314
+union 344 180
+union 263 362
+find 400
+find 197
+find 180
+find 346
+mean 260
+find 336
+union 141 43
+mean 423
+find 400
+find 64
+union 346 75
+union 64 304
+find 310
+mean 280
+union 363 109
+find 395
+mean 152
+union 183 249
+find 295
+mean 136
+mean 249
+union 388 413
+find 351
+find 221
+mean 54
+mean 353
+find 118
+find 135
+find 172
+union 438 289
+union 89 287
+mean 105
+union 131 337
+union 436 8
+find 25
+union 47 239
+find 115
+mean 29
+find 35
+union 410 322
+mean 268
+union 102 4
+union 420 65
+union 79 218
+find 274
+find 328
+union 29 206
+union 17 307
+find 28
+mean 171
+union 217 274
+mean 112
+mean 44
+mean 260
+find 267
+union 385 55
+union 242 282
+find 51
+union 172 332
+mean 140
+union 241 373
+union 311 194
+find 44
+union 6 362
+union 224 20
+mean 230
+mean 37
+find 307
+find 61
+mean 105
+mean 430
+mean 411
+mean 198
+mean 149
+union 205 351
+find 124
+find 228
+find 109
+find 77
+mean 429
+mean 313
+mean 159
+find 49
+union 10 272
+find 75
+mean 432
+mean 249
+mean 250
+find 40
+union 72 88
+union 239 221
+mean 427
+union 139 125
+mean 377
+mean 67
+find 440
+find 428
+union 37 225
+find 164
+find 257
+union 193 429
+find 365
+find 117
+union 287 242
+mean 414
+mean 352
+union 237 398
+mean 67
+mean 358
+find 145
+find 387
+union 433 211
+union 297 451
+mean 69
+find 31
+union 123 424
+mean 385
+find 188
+find 261
+mean 405
+find 99
+mean 208
+union 269 221
+mean 238
+union 422 296
+find 111
+find 428
+union 125 413
+union 276 194
+union 357 34
+mean 228
+find 314
+find 213
+find 435
+mean 310
+union 301 153
+union 266 12
+find 265
+find 400
+union 350 450
+find 187
+union 133 215
+mean 325
+mean 6
+union 14 134
+find 73
+mean 390
+union 29 379
+mean 440
+mean 76
+mean 173
+union 375 348
+union 279 451
+mean 161
+mean 87
+union 20 386
+union 285 424
+find 136
+find 345
+find 230
+mean 228
+union 77 147
+mean 223
+find 268
+union 56 90
+union 411 395
+union 67 385
+union 424 152
+mean 308
+mean 206
+find 335
+find 18
+find 248
+find 168
+union 43 51
+find 326
+union 251 11
+find 116
+mean 443
+find 317
+union 362 199
+mean 189
+union 239 170
+union 58 429
+union 26 260
+find 51
+union 189 259
+mean 354
+mean 412
+mean 395
+union 37 21
+find 431
+union 2 256
+union 179 157
+find 433
+mean 412
+union 169 286
+mean 391
+find 353
+mean 242
+mean 65
+union 136 217
+union 443 314
+mean 400
+mean 164
+find 282
+union 367 103
+find 212
+find 444
+mean 424
+find 38
+mean 123
+mean 383
+union 54 33
+find 400
+mean 65
+find 30
+union 315 356
+find 26
+mean 254
+find 130
+union 223 1
+union 279 99
+find 145
+mean 244
+union 154 348
+union 221 56
+union 281 130
+mean 29
+find 270
+union 221 247
+union 367 15
+union 92 368
+find 210
+union 216 25
+union 212 208
+mean 66
+find 147
+find 333
+mean 53
+find 451
+mean 169
+union 87 115
+find 285
+union 432 251
+mean 7
+union 221 208
+find 122
+mean 164
+mean 287
+mean 339
+find 310
+find 440
+mean 284
+mean 24
+mean 451
+find 145
+union 423 325
+mean 82
+union 381 363
+mean 274
+union 190 54
+find 191
+find 351
+mean 407
+find 80
+find 212
+union 359 203
+mean 288
+mean 376
+find 45
+mean 269
+mean 173
+find 356
+find 67
+find 415
+mean 42
+union 273 308
+union 165 387
+mean 3
+mean 26
+union 282 320
+union 207 163
+union 220 5
+find 230
+union 264 377
+find 423
+mean 211
+find 116
+find 333
+mean 268
+union 198 306
+find 338
+union 110 69
+find 4
+find 178
+union 380 23
+mean 126
+find 48
+union 125 359
+union 195 367
+find 403
+mean 274
+find 196
+union 119 95
+mean 165
+find 149
+find 206
+find 174
+union 107 7
+union 63 73
+union 27 294
+mean 137
+mean 16
+union 264 252
+union 153 445
+find 269
+mean 125
+union 172 189
+find 8
+mean 241
+union 450 15
+find 154
+union 12 418
+find 369
+mean 337
+mean 439
+find 24
+union 422 382
+union 326 158
+find 361
+mean 430
+union 231 166
+union 98 258
+union 198 129
+mean 229
+union 281 148
+mean 17
+union 326 65
+union 19 361
+union 350 227
+union 353 401
+find 193
+mean 161
+union 269 128
+mean 448
+union 18 98
+mean 39
+union 430 362
+find 38
+find 217
+find 320
+union 106 15
+find 206
+union 111 337
+find 318
+union 302 326
+mean 66
+mean 220
+mean 258
+union 435 319
+union 222 445
+find 358
+mean 91
+mean 125
+union 142 87
+union 241 210
+mean 70
+find 256
+union 372 364
+union 196 308
+union 222 241
+mean 257
+union 107 165
+union 437 105
+union 195 209
+find 297
+find 231
+union 346 243
+union 343 151
+find 443
+union 20 269
+mean 320
+mean 276
+mean 441
+find 408
+mean 249
+find 122
+find 233
+mean 278
+mean 142
+find 204
+mean 281
+mean 284
+mean 0
+union 247 429
+find 18
+mean 336
+union 386 66
+mean 122
+mean 264
+union 388 149
+find 321
+union 128 147
+union 248 450
+find 426
+union 347 232
+mean 78
+find 321
+find 401
+union 361 288
+mean 105
+union 326 366
+find 310
+union 429 92
+mean 405
+union 232 230
+find 266
+union 68 405
+find 19
+find 144
+union 71 69
+find 267
+union 89 84
+find 109
+union 144 212
+union 104 353
+union 89 245
+mean 45
+find 423
+union 305 164
+find 87
+mean 61
+union 350 94
+mean 436
+find 295
+mean 39
+union 155 301
+union 100 351
+mean 32
+find 236
+union 387 31
+find 354
+union 259 230
+mean 34
+union 142 139
+mean 312
+union 103 26
+mean 158
+mean 312
+union 88 280
+mean 375
+union 152 250
+union 433 252
+mean 337
+union 189 340
+find 432
+mean 100
+mean 252
+find 310
+find 91
+mean 20
+find 413
+find 263
+find 379
+union 399 233
+union 217 228
+find 268
+find 254
+find 223
+mean 256
+union 245 65
+mean 193
+find 422
+find 412
+mean 115
+mean 62
+mean 52
+find 4
+union 155 199
+union 417 357
+find 262
+mean 180
+find 111
+mean 167
+union 11 260
+mean 336
+mean 29
+mean 171
+union 340 36
+mean 246
+union 47 410
+mean 164
+mean 192
+union 186 34
+union 18 391
+mean 386
+mean 401
+find 379
+find 245
+union 289 46
+find 95
+mean 328
+mean 408
+union 4 411
+mean 227
+union 196 145
+find 53
+union 346 261
+find 91
+union 104 215
+union 70 243
+mean 59
+find 265
+union 444 324
+mean 130
+mean 287
+mean 163
+find 26
+find 340
+union 123 164
+mean 324
+find 214
+union 399 155
+find 443
+find 51
+union 409 305
+mean 70
+mean 243
+find 128
+find 349
+find 195
+find 238
+find 165
+find 120
+mean 86
+mean 191
+find 172
+find 112
+mean 290
+mean 214
+union 115 417
+find 134
+find 449
+union 348 24
+mean 374
+mean 369
+union 343 20
+mean 425
+mean 250
+mean 148
+mean 198
+find 57
+mean 21
+find 272
+find 99
+mean 5
+mean 335
+union 129 34
+mean 380
+union 315 429
+mean 56
+find 366
+find 68
+find 425
+find 38
+find 0
+find 6
+union 412 255
+union 89 13
+union 46 147
+mean 120
+union 373 256
+mean 336
+find 366
+mean 244
+union 45 78
+find 23
+mean 58
+mean 448
+union 170 298
+union 337 400
+mean 233
+find 431
+mean 283
+mean 249
+find 214
+mean 450
+union 83 270
+mean 21
+mean 365
+union 56 195
+mean 52
+mean 252
+find 119
+mean 273
+find 46
+union 280 101
+find 54
+find 210
+find 424
+find 194
+union 399 281
+find 337
+mean 265
+find 26
+find 301
+find 407
+find 204
+mean 74
+find 374
+union 161 272
+find 256
+union 260 372
+mean 318
+find 111
+find 216
+find 411
+union 278 66
+mean 263
+union 213 389
+union 225 223
+find 340
+union 213 6
+union 391 31
+mean 264
+union 240 200
+mean 257
+find 230
+union 173 181
+union 438 218
+find 203
+union 58 444
+find 301
+union 16 15
+find 356
+mean 176
+union 50 410
+mean 432
+union 135 7
+mean 329
+mean 127
+find 248
+find 390
+mean 318
+union 166 155
+mean 390
+find 91
+mean 351
+mean 4
+union 253 306
+union 255 441
+find 394
+find 215
+union 65 9
+mean 12
+mean 448
+mean 6
+union 34 230
+mean 120
+find 122
+find 265
+find 341
+find 424
+find 186
+union 192 73
+mean 277
+mean 9
+find 67
+union 310 111
+union 277 76
+find 9
+union 306 175
+union 90 183
+union 124 291
+find 124
+find 314
+mean 388
+find 194
+find 52
+find 191
+find 177
+mean 122
+mean 63
+union 63 399
+union 126 273
+mean 313
+union 122 82
+union 424 454
+find 381
+find 439
+mean 210
+mean 113
+find 117
+union 235 213
+union 161 331
+union 101 401
+mean 139
+union 334 222
+union 88 229
+union 162 163
+mean 440
+union 371 284
+find 7
+find 13
+mean 413
+mean 302
+union 333 130
+find 106
+mean 163
+union 61 396
+mean 145
+union 156 201
+mean 84
+mean 318
+mean 152
+union 365 388
+mean 322
+union 423 397
+find 137
+mean 79
+find 336
+find 408
+mean 324
+union 113 9
+union 407 86
+mean 333
+union 298 279
+find 372
+find 322
+find 371
+mean 431
+mean 291
+union 138 174
+union 453 305
+mean 443
+union 157 452
+union 235 163
+find 129
+find 117
+mean 98
+union 246 266
+mean 119
+union 55 295
+mean 2
+find 175
+union 237 163
+mean 334
+mean 424
+mean 323
+find 303
+mean 114
+union 202 385
+union 168 48
+mean 116
+find 240
+find 401
+find 444
+union 85 360
+mean 199
+find 352
+union 173 238
+mean 370
+union 129 20
+mean 343
+mean 197
+find 197
+union 399 416
+find 180
+union 151 263
+find 187
+union 309 334
+union 165 43
+mean 426
+find 130
+find 33
+union 98 382
+mean 394
+union 409 238
+mean 393
+find 106
+union 289 249
+union 373 102
+mean 346
+mean 52
+mean 347
+find 149
+mean 164
+union 444 166
+mean 40
+find 451
+union 412 404
+union 28 406
+union 280 443
+union 354 281
+find 258
+find 320
+find 284
+find 32
+union 300 107
+find 70
+mean 425
+union 293 157
+union 160 166
+union 361 311
+find 438
+mean 139
+find 434
+find 267
+mean 12
+union 436 160
+mean 358
+find 342
+union 194 20
+find 278
+find 88
+union 53 67
+find 46
+mean 218
+union 249 11
+union 80 59
+mean 411
+mean 337
+union 79 163
+find 303
+find 240
+union 205 408
+union 376 382
+find 437
+union 122 300
+mean 217
+union 360 63
+find 397
+mean 193
+find 45
+find 412
+union 380 350
+find 437
+mean 266
+find 203
+mean 448
+mean 181
+find 279
+mean 324
+mean 160
+find 154
+mean 439
+union 436 178
+union 343 98
+find 270
+union 174 166
+find 189
+find 19
+mean 176
+mean 45
+find 256
+find 248
+find 357
+mean 437
+mean 62
+find 19
+union 88 103
+find 313
+find 347
+mean 228
+union 379 100
+find 49
+mean 106
+union 116 316
+mean 57
+mean 192
+mean 76
+find 26
+union 394 278
+union 436 43
+find 33
+mean 206
+union 142 379
+mean 261
+mean 228
+union 172 92
+union 324 233
+mean 72
+mean 347
+union 338 453
+mean 82
+mean 184
+mean 29
+union 454 59
+union 360 26
+union 27 49
+mean 213
+find 215
+mean 164
+union 330 4
+union 365 393
+find 151
+mean 320
+union 350 169
+mean 183
+union 149 274
+union 399 413
+union 389 407
+mean 184
+mean 38
+mean 418
+mean 403
+union 288 405
+union 337 160
+mean 420
+union 325 180
+find 2
+union 372 180
+mean 413
+find 241
+mean 254
+mean 257
+find 299
+find 395
+mean 129
+mean 209
+mean 29
+find 351
+union 89 220
+mean 289
+union 429 124
+union 28 258
+find 127
+find 100
+union 426 319
+mean 233
+find 18
+find 64
+find 432
+find 193
+find 394
+find 263
+union 321 155
+mean 366
+find 426
+find 24
+mean 152
+find 220
+find 23
+find 106
+union 62 54
+find 349
+union 109 55
+mean 3
+union 11 66
+union 7 67
+union 98 415
+mean 101
+union 71 24
+find 25
+mean 238
+union 105 120
+find 201
+find 116
+union 34 348
+union 447 76
+mean 200
+union 303 449
+mean 433
+mean 134
+mean 149
+union 70 329
+find 95
+mean 0
+union 269 200
+find 293
+union 370 289
+mean 123
+mean 106
+mean 346
+mean 419
+union 375 10
+mean 57
+mean 431
+find 318
+union 83 383
+mean 105
+find 162
+union 362 334
+find 130
+mean 356
+union 220 225
+mean 432
+union 78 135
+union 274 16
+union 51 132
+find 289
+mean 48
+find 318
+mean 380
+union 134 194
+mean 120
+union 332 160
+find 390
+union 94 402
+mean 203
+union 449 402
+mean 285
+mean 201
+mean 244
+find 182
+find 51
+union 372 422
+union 378 268
+mean 41
+union 199 250
+union 32 293
+mean 391
+union 100 391
+mean 288
+mean 281
+union 273 438
+find 204
+mean 304
+find 113
+find 315
+union 277 139
+mean 389
+union 6 303
+mean 403
+union 67 69
+mean 360
+mean 312
+mean 176
+union 108 12
+union 65 411
+mean 185
+find 174
+union 414 82
+find 221
+union 66 240
+union 127 284
+mean 207
+find 168
+union 223 375
+mean 410
+find 41
+union 157 160
+mean 374
+union 13 218
+find 249
+mean 123
+union 132 309
+find 132
+find 199
+mean 296
+find 285
+find 305
+union 429 389
+mean 147
+find 25
+mean 350
+find 187
+mean 318
+find 317
+union 216 252
+find 18
+find 83
+union 440 251
+union 373 167
+find 81
+union 101 84
+find 436
+union 164 366
+mean 384
+union 330 313
+find 331
+mean 242
+union 56 319
+find 269
+union 221 438
+mean 376
+find 36
+mean 88
+find 258
+find 326
+mean 75
+mean 400
+union 236 92
+find 160
+union 13 372
+find 216
+union 169 145
+mean 194
+find 417
+mean 172
+mean 192
+mean 316
+mean 80
+mean 441
+union 28 337
+mean 53
+find 13
+mean 99
+union 418 355
+find 236
+union 361 443
+mean 262
+union 181 4
+find 368
+mean 415
+regions
+quit

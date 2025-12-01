@@ -1,0 +1,174 @@
+float
+init 34
+union 4 0
+union 19 1
+union 3 32
+find 25
+find 5
+union 22 10
+mean 12
+find 12
+union 28 4
+union 14 33
+union 27 8
+union 11 27
+mean 17
+union 9 13
+union 18 12
+find 16
+find 21
+find 25
+mean 22
+union 3 26
+find 11
+find 11
+mean 1
+union 24 17
+union 23 1
+union 19 7
+find 3
+find 14
+mean 25
+mean 22
+union 19 20
+union 25 22
+union 9 33
+union 10 26
+find 18
+find 14
+find 18
+union 3 24
+find 22
+union 6 31
+mean 13
+union 18 21
+mean 5
+find 31
+mean 0
+mean 19
+find 32
+union 14 31
+union 19 5
+mean 15
+find 17
+union 3 32
+find 27
+mean 11
+mean 13
+find 7
+union 19 20
+union 24 19
+union 28 24
+union 18 31
+union 30 15
+union 4 5
+union 26 28
+mean 29
+find 24
+mean 1
+find 27
+find 31
+union 19 26
+find 17
+mean 29
+mean 23
+mean 10
+mean 22
+find 5
+find 25
+union 22 33
+mean 26
+union 26 24
+union 30 30
+mean 21
+union 6 22
+mean 5
+union 16 6
+find 3
+find 5
+mean 20
+union 14 27
+union 9 22
+find 7
+find 24
+mean 6
+mean 18
+union 14 14
+union 7 30
+union 32 31
+find 5
+find 25
+union 24 4
+mean 26
+find 28
+find 25
+union 20 15
+mean 21
+find 6
+mean 15
+mean 15
+union 8 6
+mean 18
+find 6
+union 22 19
+union 13 10
+find 2
+find 31
+union 0 11
+union 16 27
+find 16
+mean 31
+mean 4
+find 5
+find 31
+mean 19
+mean 26
+union 4 17
+mean 15
+find 19
+union 12 20
+find 6
+find 22
+mean 29
+find 17
+union 7 1
+find 7
+find 14
+union 29 13
+find 21
+union 25 29
+find 6
+find 27
+union 11 25
+mean 14
+union 32 0
+find 21
+union 14 33
+union 28 3
+find 22
+find 14
+mean 10
+find 18
+find 32
+mean 25
+mean 17
+find 6
+mean 23
+find 3
+mean 19
+union 9 29
+find 16
+union 15 25
+mean 9
+union 19 15
+mean 2
+union 9 18
+mean 20
+find 9
+union 30 14
+find 17
+mean 31
+union 11 5
+find 27
+regions
+quit

@@ -1,0 +1,21 @@
+
+
+
+
+230
+-890
+binary heap is empty!
+binary heap is empty!
+
+
+
+645
+235
+235
+
+491
+235
+-474
+-474
+-474
+-474

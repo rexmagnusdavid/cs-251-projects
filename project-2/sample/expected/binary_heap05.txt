@@ -1,0 +1,76 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+-97.77
+-67.52
+-57.72
+-57.65
+-57.13
+-55.84
+-46.84
+-39.99
+-38.6
+-27.71
+-9.21
+-5.31
+66.97
+99.08
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+
+-48.51
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+
+
+
+
+
+-93.46
+-89.35
+-71.13
+42.01
+53.97
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+
+

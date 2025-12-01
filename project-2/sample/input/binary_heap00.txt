@@ -1,0 +1,10 @@
+float
+min heap
+insert 99.62
+insert -50.87
+insert 45.97
+insert -13.41
+extract
+extract
+extract
+quit

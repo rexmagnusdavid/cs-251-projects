@@ -1,0 +1,16 @@
+int
+3 8
+183 219 133 165 134 193 159 143 153 21 105 50 43 100 24 236 153 76 222 208 188 36 190 34
+segment 15
+regions
+map
+clear
+segment 26
+regions
+map
+clear
+segment 17
+regions
+map
+clear
+quit

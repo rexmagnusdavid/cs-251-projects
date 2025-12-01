@@ -1,0 +1,77 @@
+float
+min heap
+insert -5.31
+insert -27.71
+insert -57.65
+insert 66.97
+insert -46.84
+insert -39.99
+insert -38.60
+insert 99.08
+insert -55.84
+insert -57.13
+insert -57.72
+insert -67.52
+insert -9.21
+insert -97.77
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert -48.51
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert -89.35
+insert -93.46
+insert -71.13
+insert 53.97
+insert 42.01
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert -44.23
+insert 81.38
+quit

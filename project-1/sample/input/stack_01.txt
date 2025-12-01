@@ -1,0 +1,10 @@
+int
+pop
+peek
+push 0
+getSize
+pop
+getSize
+pop
+peek
+quit

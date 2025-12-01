@@ -1,0 +1,22 @@
+Initialized with 5 elements.
+Root of 2 is 2
+Mean of region containing 0 is 1
+Root of 1 is 1
+Unioned 1 and 2
+Unioned 0 and 4
+Unioned 1 and 3
+Mean of region containing 4 is 1
+Unioned 0 and 2
+Error: Attempted to union a region with itself (region 1)
+Mean of region containing 2 is 1
+Mean of region containing 4 is 1
+Root of 3 is 1
+Root of 1 is 1
+Error: Attempted to union a region with itself (region 1)
+Error: Attempted to union a region with itself (region 1)
+Mean of region containing 3 is 1
+Root of 2 is 1
+Root of 2 is 1
+Mean of region containing 3 is 1
+Error: Attempted to union a region with itself (region 1)
+Region count: 1

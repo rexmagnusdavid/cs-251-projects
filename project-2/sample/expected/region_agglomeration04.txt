@@ -1,0 +1,22 @@
+Total regions: 16
+Region IDs:
+0	1	2
+3	1	1
+6	7	7
+9	7	11
+12	7	11
+15	16	17
+18	18	20
+18	22	23
+
+Region Mean Intensities:
+186	232	179
+112	232	232
+45	109	109
+165	109	41
+34	109	41
+123	71	114
+192	192	231
+192	65	122
+Class reset for next segment
+

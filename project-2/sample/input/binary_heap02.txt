@@ -1,0 +1,21 @@
+int
+min heap
+insert -39
+insert 386
+insert 481
+insert -637
+insert 952
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert -586
+insert 815
+insert -829
+insert 618
+insert -919
+quit

@@ -1,0 +1,36 @@
+int
+max heap
+insert 321
+insert 162
+insert 520
+insert -171
+insert -997
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert 117
+insert -746
+insert 567
+insert -672
+insert -877
+insert -447
+insert -425
+insert 860
+insert -106
+insert -706
+insert 593
+insert -27
+insert -949
+extract
+extract
+extract
+extract
+extract
+quit

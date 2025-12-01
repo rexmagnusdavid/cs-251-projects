@@ -1,0 +1,35 @@
+
+
+
+
+
+
+
+520
+321
+162
+-171
+-997
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+binary heap is empty!
+
+
+
+
+
+
+
+
+
+
+
+
+
+860
+593
+567
+117
+-27

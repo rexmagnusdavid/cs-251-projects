@@ -1,0 +1,10 @@
+int
+add 0
+add 3
+add 2
+add 1
+remove
+remove
+remove
+remove
+quit

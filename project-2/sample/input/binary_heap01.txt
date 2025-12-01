@@ -1,0 +1,14 @@
+string
+min heap
+insert dragonfruit
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert pear
+insert papaya
+quit

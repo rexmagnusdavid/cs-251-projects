@@ -1,0 +1,153 @@
+string
+min heap
+insert banana
+insert orange
+insert orange
+insert lime
+insert mango
+insert plum
+insert watermelon
+insert strawberry
+insert pear
+insert mango
+insert plum
+insert orange
+insert plum
+insert banana
+insert banana
+insert mango
+insert strawberry
+insert pineapple
+insert banana
+insert pomegranate
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+peek
+insert pomegranate
+insert pear
+insert orange
+insert mango
+insert watermelon
+insert papaya
+insert pear
+insert plum
+insert lemon
+insert apple
+insert orange
+insert blueberry
+insert lemon
+insert coconut
+insert peach
+insert pear
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+insert pineapple
+insert mango
+insert mango
+insert blueberry
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+peek
+insert dragonfruit
+insert apple
+insert strawberry
+insert dragonfruit
+insert pear
+insert strawberry
+insert watermelon
+insert plum
+insert grape
+insert kiwi
+insert pear
+insert strawberry
+insert lemon
+insert strawberry
+insert watermelon
+insert banana
+insert peach
+insert plum
+insert mango
+extract
+extract
+extract
+peek
+peek
+peek
+insert mango
+insert watermelon
+insert kiwi
+insert papaya
+insert pear
+insert pomegranate
+insert blueberry
+insert orange
+insert lime
+insert banana
+insert grape
+insert coconut
+insert banana
+insert papaya
+insert pomegranate
+insert plum
+insert mango
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+extract
+peek
+peek
+insert lime
+insert mango
+insert pear
+insert watermelon
+insert watermelon
+insert coconut
+insert strawberry
+insert pineapple
+quit

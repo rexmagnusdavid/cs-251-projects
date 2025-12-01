@@ -1,0 +1,32 @@
+float
+init 9
+find 2
+find 5
+mean 5
+union 1 6
+find 6
+mean 2
+union 8 5
+union 2 0
+find 6
+union 8 5
+mean 1
+union 0 7
+union 3 1
+find 3
+find 5
+find 6
+union 2 4
+mean 8
+union 5 3
+union 1 6
+find 0
+mean 4
+union 3 8
+find 7
+union 5 7
+mean 3
+mean 8
+find 5
+regions
+quit
